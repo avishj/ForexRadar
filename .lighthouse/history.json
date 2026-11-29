@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "lastUpdated": "2026-11-22T04:39:10.536Z",
+  "lastUpdated": "2026-11-29T05:04:58.421Z",
   "paths": {
     "desktop:/": {
-      "consecutiveFailures": 0,
-      "lastSeen": "2026-11-22T04:39:10.529Z",
+      "consecutiveFailures": 1,
+      "lastSeen": "2026-11-29T05:04:58.348Z",
       "runs": [
         {
           "metrics": {
@@ -533,12 +533,23 @@
             "interactive": 476.20899999999995
           },
           "timestamp": "2026-11-22T04:39:10.529Z"
+        },
+        {
+          "metrics": {
+            "first-contentful-paint": 297.28999999999996,
+            "largest-contentful-paint": 483.28999999999996,
+            "cumulative-layout-shift": 0,
+            "total-blocking-time": 32,
+            "speed-index": 484.0061165798429,
+            "interactive": 500.969
+          },
+          "timestamp": "2026-11-29T05:04:58.348Z"
         }
       ]
     },
     "mobile:/": {
-      "consecutiveFailures": 0,
-      "lastSeen": "2026-11-22T04:39:10.535Z",
+      "consecutiveFailures": 1,
+      "lastSeen": "2026-11-29T05:04:58.421Z",
       "runs": [
         {
           "metrics": {
@@ -1067,12 +1078,23 @@
             "interactive": 2304.1620000000003
           },
           "timestamp": "2026-11-22T04:39:10.535Z"
+        },
+        {
+          "metrics": {
+            "first-contentful-paint": 1118.7640000000001,
+            "largest-contentful-paint": 2321.764,
+            "cumulative-layout-shift": 0,
+            "total-blocking-time": 209,
+            "speed-index": 1621.5188684357372,
+            "interactive": 2362.068
+          },
+          "timestamp": "2026-11-29T05:04:58.421Z"
         }
       ]
     },
     "tablet:/": {
-      "consecutiveFailures": 0,
-      "lastSeen": "2026-11-22T04:39:10.535Z",
+      "consecutiveFailures": 1,
+      "lastSeen": "2026-11-29T05:04:58.421Z",
       "runs": [
         {
           "metrics": {
@@ -1601,6 +1623,17 @@
             "interactive": 489.509
           },
           "timestamp": "2026-11-22T04:39:10.535Z"
+        },
+        {
+          "metrics": {
+            "first-contentful-paint": 297.00800000000004,
+            "largest-contentful-paint": 493.71900000000005,
+            "cumulative-layout-shift": 0,
+            "total-blocking-time": 142,
+            "speed-index": 634.5642535041769,
+            "interactive": 628.921
+          },
+          "timestamp": "2026-11-29T05:04:58.421Z"
         }
       ]
     }
