@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-13T11:14:49.932Z",
+  "lastUpdated": "2026-12-20T03:15:56.930Z",
   "paths": {
     "desktop:/": {
-      "consecutiveFailures": 0,
-      "lastSeen": "2026-12-13T11:14:49.926Z",
+      "consecutiveFailures": 1,
+      "lastSeen": "2026-12-20T03:15:56.924Z",
       "runs": [
         {
           "metrics": {
@@ -566,12 +566,23 @@
             "interactive": 480.318
           },
           "timestamp": "2026-12-13T11:14:49.926Z"
+        },
+        {
+          "metrics": {
+            "first-contentful-paint": 310,
+            "largest-contentful-paint": 496,
+            "cumulative-layout-shift": 0,
+            "total-blocking-time": 59,
+            "speed-index": 512.4337300336291,
+            "interactive": 500.1500000000001
+          },
+          "timestamp": "2026-12-20T03:15:56.924Z"
         }
       ]
     },
     "mobile:/": {
-      "consecutiveFailures": 1,
-      "lastSeen": "2026-12-13T11:14:49.932Z",
+      "consecutiveFailures": 0,
+      "lastSeen": "2026-12-20T03:15:56.929Z",
       "runs": [
         {
           "metrics": {
@@ -1133,12 +1144,23 @@
             "interactive": 2311.6590000000006
           },
           "timestamp": "2026-12-13T11:14:49.932Z"
+        },
+        {
+          "metrics": {
+            "first-contentful-paint": 1114.047,
+            "largest-contentful-paint": 2216.198,
+            "cumulative-layout-shift": 0,
+            "total-blocking-time": 24,
+            "speed-index": 1431.621198228274,
+            "interactive": 2295.6500000000005
+          },
+          "timestamp": "2026-12-20T03:15:56.929Z"
         }
       ]
     },
     "tablet:/": {
       "consecutiveFailures": 0,
-      "lastSeen": "2026-12-13T11:14:49.932Z",
+      "lastSeen": "2026-12-20T03:15:56.929Z",
       "runs": [
         {
           "metrics": {
@@ -1700,6 +1722,17 @@
             "interactive": 487.904
           },
           "timestamp": "2026-12-13T11:14:49.932Z"
+        },
+        {
+          "metrics": {
+            "first-contentful-paint": 309.31399999999996,
+            "largest-contentful-paint": 490.751,
+            "cumulative-layout-shift": 0,
+            "total-blocking-time": 50,
+            "speed-index": 511.6591092007196,
+            "interactive": 501.11400000000003
+          },
+          "timestamp": "2026-12-20T03:15:56.929Z"
         }
       ]
     }
